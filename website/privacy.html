@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — BtAts Bot ✨</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">Overview</a>
+      <a href="privacy.html" class="active">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+
+    <div class="card">
+      <h1>Privacy Policy for BtAts Bot ✨</h1>
+      <p><strong>Application ID:</strong> 470690118559334400<br /><strong>Last Updated:</strong> December 2026</p>
+
+      <h2>1. Data We Store</h2>
+      <p>BtAts Bot ✨ stores only server-level configuration settings configured by server administrators:</p>
+      <ul>
+        <li>Discord Guild (Server) IDs, Channel IDs (welcome, leave, mod-log), and Auto-Role IDs.</li>
+        <li>Server Auto-Moderation rules (toggles, mention limits, spam thresholds, and admin-defined blocked words).</li>
+        <li>Server-defined passive keyword auto-responses.</li>
+      </ul>
+
+      <h2>2. Message Content &amp; Member Data Handling</h2>
+      <ul>
+        <li><strong>Zero Message Content Storage:</strong> Message content accessed via the <code>Message Content Intent</code> is evaluated strictly in ephemeral RAM for real-time Auto-Moderation and passive keyword triggers, then immediately discarded. Messages are never written to disk, logged to databases, or shared with third parties.</li>
+        <li><strong>Ephemeral Anti-Spam Counters:</strong> Rate-limit timestamps are kept temporarily in memory for a few seconds and automatically pruned.</li>
+        <li><strong>Member Events:</strong> Join and leave events accessed via the <code>Guild Members Intent</code> are processed in real time to send welcome/leave embeds, assign auto-roles, and compute member statistics. No user profiles or message histories are collected or sold.</li>
+      </ul>
+
+      <h2>3. Data Retention &amp; Deletion</h2>
+      <p>
+        Server administrators can clear or modify their server settings at any time using the bot's slash commands,
+        or request full removal of their Guild ID configuration by removing the bot or contacting the developer through Discord.
+      </p>
+    </div>
+
+    <footer>
+      BtAts Bot ✨ (Application ID: 470690118559334400)
+    </footer>
+  </div>
+</body>
+</html>

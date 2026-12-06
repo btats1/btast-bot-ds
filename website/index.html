@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BtAts Bot ✨ — Features & Privileged Intents Transparency</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="active">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+
+    <section class="hero">
+      <span class="badge">Discord App ID: 470690118559334400</span>
+      <h1>BtAts Bot ✨</h1>
+      <p>
+        A privacy-first Discord server security, member onboarding, and real-time Auto-Moderation bot.
+        All administrative and user commands use native Discord Slash Commands (<code>/</code>).
+      </p>
+    </section>
+
+    <div class="card">
+      <h2>How Privileged Intents Are Used</h2>
+      <h3>1. Guild Members Intent</h3>
+      <ul>
+        <li><strong>Welcome &amp; Leave Automation:</strong> Greets new members in the server's configured channel and notifies moderators when members leave.</li>
+        <li><strong>Automatic Role Assignment:</strong> Assigns a server-configured onboarding role upon join.</li>
+        <li><strong>New-Account Raid Alerts:</strong> Inspects joining account age against a server-defined threshold to alert moderators of potential raid accounts.</li>
+        <li><strong>Member Breakdown (<code>/server-stats</code>):</strong> Computes human vs. bot member counts accurately.</li>
+      </ul>
+
+      <h3>2. Message Content Intent</h3>
+      <ul>
+        <li><strong>Real-Time Auto-Moderation:</strong> Scans incoming and edited messages strictly in memory to block unauthorized Discord invite links, server-configured prohibited words, mass mentions, and rapid spam floods.</li>
+        <li><strong>Passive Keyword Auto-Responder:</strong> Allows server admins to configure automatic answers when community members mention specific keywords in chat without needing a slash command.</li>
+        <li><strong>No Prefix Commands:</strong> All interactive commands are implemented as Discord Slash Commands (<code>/help</code>, <code>/setup-welcome</code>, <code>/setup-automod</code>, <code>/trigger</code>, <code>/server-stats</code>).</li>
+      </ul>
+    </div>
+
+    <footer>
+      BtAts Bot ✨ (Application ID: 470690118559334400) • Built in compliance with the Discord Developer Policy.
+    </footer>
+  </div>
+</body>
+</html>
